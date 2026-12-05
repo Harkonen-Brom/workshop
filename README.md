@@ -38,4 +38,4 @@ I already build with Grok every day: agents, scheduled work, a production Worker
 
 —
 
-John Burchfield · [X: @QuantumBard](https://x.com/QuantumBard) · [LinkedIn](https://www.linkedin.com/in/jrbexecutive)
+John Burchfield · [X: @TheQuantumBard](https://x.com/TheQuantumBard) · [LinkedIn](https://www.linkedin.com/in/jrbexecutive)
